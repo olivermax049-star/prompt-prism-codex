@@ -1,0 +1,12 @@
+{
+  "name": "prompt-prism-local",
+  "interface": {"displayName":"Prompt Prism · Local"},
+  "plugins": [
+    {
+      "name":"prompt-prism",
+      "source":{"source":"local","path":"./plugins/prompt-prism"},
+      "policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},
+      "category":"Productivity"
+    }
+  ]
+}

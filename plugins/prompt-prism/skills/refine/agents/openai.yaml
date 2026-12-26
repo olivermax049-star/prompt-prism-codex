@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refine prompt · 精简提示词"
+  short_description: "Review uncertain edits before adopting a refined prompt"
+  default_prompt: "Use $prompt-prism:refine to refine this prompt. Show ambiguous edits for my approval."

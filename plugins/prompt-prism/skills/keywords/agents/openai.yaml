@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keywords · 关键词"
+  short_description: "Extract distinctive terms and phrases from the source"
+  default_prompt: "Use $prompt-prism:keywords to extract terms from this prompt."

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prompt-prism",
+  "version": "1.4.0",
+  "description": "Refine prompts in English or Chinese and review unclear edits. 提炼关键词，提示词含糊时先确认优化稿。",
+  "author":{"name":"Prompt Prism Contributors"},
+  "license":"MIT",
+  "keywords":["prompts","keywords","Chinese","English","editing"],
+  "extensions":{
+    "com.openai":{
+      "interface":{
+        "displayName":"Prompt Prism · 词简",
+        "shortDescription":"Refine prompts and extract keywords · 精简提示词与提取关键词",
+        "longDescription":"Review proposed edits when the intent is unclear. Approve the exact draft or keep only keywords from your original. 含糊时先看优化稿。同意才采用，不同意只提炼原文关键词。",
+        "developerName":"Prompt Prism Contributors",
+        "category":"Productivity",
+        "capabilities":["Read"],
+        "brandColor":"#3C49D4",
+        "composerIcon":"./assets/icon.png",
+        "logo":"./assets/icon.png",
+        "defaultPrompt":["精简提示词，含糊时先给我看优化稿，等我确认。","Extract only the keywords from this prompt.","Refine this prompt and flag conflicting requirements."]
+      }
+    }
+  }
+}
